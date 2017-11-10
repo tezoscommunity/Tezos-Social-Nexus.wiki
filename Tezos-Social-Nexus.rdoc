@@ -23,7 +23,7 @@ wanted it to point to something, so that was never meant to be it’s domain nam
 
 Vanilla
 is old, but it has tremendous community support and extensions: everything from chat boards to polling to mailing
-to commence, etc. Visit the Vanilla community, and you’ll see all the publicly available and free extensions.
+to ecommerce, etc. Visit the Vanilla community, and you’ll see all the publicly available and free extensions.
 See https://open.vanillaforums.com/
 
 I had been thinking of setting up a Tezos Social Nexus (exactly as aeaf123 described), a part of which is 
