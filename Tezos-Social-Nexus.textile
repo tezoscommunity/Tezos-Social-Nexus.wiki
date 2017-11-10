@@ -1,0 +1,64 @@
+=====
+10Nov17
+
+As most of you know, a few of us formed a group a few months ago to consider a Tezos Community Governance forum.
+Our first task was to evaluate a suitable “platform” where such a thing could be hosted and maintained.
+That turned out to be a much more difficult endeavor than it seems (some people thought we have enough channels
+of communication to discuss things and we should not reach for “centralization,” some thought that we should
+just allow things to roll organically and not push a particular direction or platform, another very difficult
+consideration was how to create a governance nexus where no one dominates (for instance, control of the platform
+by being Admin or owner of the domain, a group or cabal forming that become gatekeepers, “influencers” getting
+to determine most things while 95% of the people either ignore everything— until something consequential happens—
+or passively allow things to roll along, etc…) 
+
+TezosAgora came out of this need for a “vetted” place. But, it’s an incremental step, because while it provides
+an excellent way to screen and allow only those who have a Tezos Genesis public key to enter, it does not have
+all the facilities for a governance forum: poll taking, message boards, persistent content such as a posted
+proposal, wiki capability. Perhaps Discord is capable of some of these things, but it would take a stretch of
+development, and some serious attention from some dedicated and serious people.
+
+In any case, a few Tezzites reviewed the “Vanilla” platform, and I set up a test site that is now dormant. 
+(www.cryptopeekaboo.io  points to the domain, but that domain name was registered as a lark and I just
+wanted it to point to something, so that was never meant to be it’s domain name)
+
+Vanilla
+is old, but it has tremendous community support and extensions: everything from chat boards to polling to mailing
+to commence, etc. Visit the Vanilla community, and you’ll see all the publicly available and free extensions.
+See https://open.vanillaforums.com/
+
+I had been thinking of setting up a Tezos Social Nexus (exactly as aeaf123 described), a part of which is 
+Tezos Community Governance. The good thing about a Tezos Social Nexus is if we all hang out there in some form
+or another, governance, discussion, voting may come naturally there. I want to emphasize that we don’t want to 
+set up THE OFFICIAL place, or THE ONE place for discussion on governance; that was never the intention. I don’t
+want to be involved in any kind of “exclusivity” or “exclusion,” or “dominance” by particular cliques.
+
+So, here is my suggestion:
+since the site is set up, let’s have some people volunteer to become Admins for particular areas: chat, wiki,
+message boards, news, … all the things aeaf123 suggested (which I could not have articulated any better, thought 
+I had the same idea). Review all the Vanilla extensions possible, and let me know which ones you want to set up
+and work on, and I will load it up on the server. I have no more experience than you in this, so it’s a trial.
+Let’s give it a try and see if it gets sea legs or does a pratfall. Doesn’t matter. Maybe we learn 
+and have a laugh.
+So message me on RIOT and volunteer to manage some aspect or extension of the site.
+
+Zero-Hour-Zulu
+on Tezos RIOT
+
+******
+To quote @aeaf123 in full (10Nov17 07:09 PST, Tezos RIOT)
+How about a social media lite platform that is exclusive to Tezos holders?
+It can take a few features from facebook, reddit, twitter, the various chat clients, etc (All-in-one).
+Have devs, founders, Tezos friends, foundation members, and delegates as points that would populate your newsfeed.
+In addition, there would be Admin pinned posts such as voting for upcoming protocol upgrades and other things.
+Maybe even top reddit posts and tweets in the feed as well.
+You could visit the Devs, founders, and delegates pages.
+Their pages would have blogs or vlogs on projects they have completed, or that they are working on.
+They would show up in the newsfeed of course, but you could just visit their pages if you need to get caught up<br />
+They could also have their opinions on potential protocol upgrades, or what another project is working on outside of Tezos
+that may be a good fit to have.
+The goal is having information that will stick and can get the community on the same page(no pun intended).
+There really isn't a concentrated point of information for any cryptocurrency.
+You have to jump around too much. (Eg. Forum/message board, reddit, twitter, youtube, facebook, etc.)
+Since community voting will be the driver, I feel that a social media lite platform specific for Tezos would be invaluable
+to have.
+******
