@@ -26,7 +26,7 @@ is old, but it has tremendous community support and extensions: everything from 
 to ecommerce, etc. Visit the Vanilla community, and you’ll see all the publicly available and free extensions.
 See https://open.vanillaforums.com
 
-I had been thinking of setting up a Tezos Social Nexus (exactly as aeaf123 described), a part of which is 
+I had been thinking of setting up a Tezos Social Nexus (TSN) (exactly as aeaf123 described), a part of which is 
 Tezos Community Governance. The good thing about a Tezos Social Nexus is if we all hang out there in some form
 or another, governance, discussion, voting may come naturally there. I want to emphasize that we don’t want to 
 set up THE OFFICIAL place, or THE ONE place for discussion on governance; that was never the intention. I don’t
